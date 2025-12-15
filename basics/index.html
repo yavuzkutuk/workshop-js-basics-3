@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop JS Basics 3 - Functions</title>
+</head>
+<body>
+    <h1>Workshop JavaScript - Fonctions</h1>
+    <div id="output"></div>
+    
+    <!-- Inclure le fichier functions.js -->
+    <script src="functions.js"></script>
+    <script>
+        // Tests et appels des fonctions
+        const outputDiv = document.getElementById('output');
+        
+        function displayResult(text) {
+            const p = document.createElement('p');
+            p.textContent = text;
+            outputDiv.appendChild(p);
+        }
+        
+        // Affichage des résultats des tests
+        displayResult("=== Tests des fonctions ===");
+    </script>
+</body>
+</html>
